@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "TodoApp",
+    "slug": "001-todo-list-app",
+    "version": "1.0.0",
+    "sdkVersion": "54.0.0",
+    "newArchEnabled": true,
+    "userInterfaceStyle": "automatic",
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "2100f80d-7306-42e1-a899-4ca3c12785d1"
+      }
+    },
+    "owner": "dev_rafiu"
+  }
+}
